@@ -1,6 +1,6 @@
 {
-  "name": "superpowers",
-  "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+  "name": "superpowers-lite",
+  "description": "Superpowers skills, invoked only on request (fork of obra/superpowers)",
   "version": "7.0.2",
   "author": {
     "name": "Jesse Vincent",
